@@ -1,0 +1,43 @@
+terminal_code,terminal_name,berth_wharf,port_authority,superintendent,max_daily_crane_capacity
+TRM-PTP01,PTP Container Terminal 1,Berth-01,LPJ,Capt. Haris Fadzilah,950
+TRM-PTP02,PTP Container Terminal 1,Berth-02,LPJ,Capt. Haris Fadzilah,950
+TRM-PTP03,PTP Container Terminal 1,Berth-03,LPJ,Capt. Haris Fadzilah,400
+TRM-PTP04,PTP Container Terminal 1,Berth-04,LPJ,Capt. Haris Fadzilah,950
+TRM-PTP05,PTP Container Terminal 2,Berth-05,LPJ,Capt. Haris Fadzilah,950
+TRM-PTP06,PTP Container Terminal 2,Berth-06,LPJ,Capt. Haris Fadzilah,950
+TRM-PTP07,PTP Container Terminal 2,Berth-07,LPJ,Capt. Roslan Md Desa,950
+TRM-PTP08,PTP Container Terminal 2,Berth-08,LPJ,Capt. Roslan Md Desa,950
+TRM-PTP09,PTP Super-Post Panamax Pier,Berth-09,LPJ,Capt. Roslan Md Desa,1000
+TRM-PTP10,PTP Super-Post Panamax Pier,Berth-10,LPJ,Capt. Roslan Md Desa,1000
+TRM-PTP11,PTP Super-Post Panamax Pier,Berth-11,LPJ,Capt. Roslan Md Desa,1000
+TRM-PTP12,PTP Super-Post Panamax Pier,Berth-12,LPJ,Capt. Roslan Md Desa,1000
+TRM-JPG01,Pasir Gudang Container Wharves,Wharf-01,LPJ,Kamarul Zaman bin Yahya,650
+TRM-JPG02,Pasir Gudang Container Wharves,Wharf-02,LPJ,Kamarul Zaman bin Yahya,650
+TRM-JPG03,Pasir Gudang Multi-Purpose Pier,Wharf-03,LPJ,Kamarul Zaman bin Yahya,650
+TRM-JPG04,Pasir Gudang Multi-Purpose Pier,Wharf-04,LPJ,Kamarul Zaman bin Yahya,650
+TRM-WPK01,Westports CT1 Terminal,Berth-CT01,PKA,Capt. Devan Pillai,950
+TRM-WPK02,Westports CT1 Terminal,Berth-CT02,PKA,Capt. Devan Pillai,950
+TRM-WPK03,Westports CT2 Terminal,Berth-CT03,PKA,Capt. Devan Pillai,950
+TRM-WPK04,Westports CT2 Terminal,Berth-CT04,PKA,Capt. Devan Pillai,950
+TRM-WPK05,Westports CT3 Mega-Berth,Berth-CT05,PKA,Capt. Devan Pillai,1000
+TRM-WPK06,Westports CT3 Mega-Berth,Berth-CT06,PKA,Capt. Devan Pillai,1000
+TRM-WPK07,Westports Deepsea Gateway,Berth-CT07,PKA,Capt. Jason Wong,1000
+TRM-WPK08,Westports Deepsea Gateway,Berth-CT08,PKA,Capt. Jason Wong,1000
+TRM-WPK09,Westports Feedering Pier,Berth-CT09,PKA,Capt. Jason Wong,350
+TRM-NPK01,Northport Container Terminal 1,Berth-NP01,PKA,Capt. Jason Wong,650
+TRM-NPK02,Northport Container Terminal 1,Berth-NP02,PKA,Capt. Jason Wong,650
+TRM-NPK03,Northport Container Terminal 2,Berth-NP03,PKA,Zulkhairi bin Ismail,650
+TRM-NPK04,Northport Container Terminal 2,Berth-NP04,PKA,Zulkhairi bin Ismail,650
+TRM-PPG01,North Butterworth Terminal NB1,Wharf-NB01,SPPP,Capt. Lee Boon Chuan,450
+TRM-PPG02,North Butterworth Terminal NB1,Wharf-NB02,SPPP,Capt. Lee Boon Chuan,450
+TRM-PPG03,North Butterworth Terminal NB2,Wharf-NB03,SPPP,Capt. Lee Boon Chuan,450
+TRM-PPG04,North Butterworth Terminal NB2,Wharf-NB04,SPPP,Capt. Lee Boon Chuan,450
+TRM-PPG05,Prai Feeder Pier,Wharf-PR01,SPPP,Siti Aminah Zakaria,200
+TRM-PPG06,Prai Feeder Pier,Wharf-PR02,SPPP,Siti Aminah Zakaria,450
+TRM-PPG07,Swettenham Coastal Pier,Wharf-SW01,SPPP,Siti Aminah Zakaria,450
+TRM-KTN01,Kuantan Deepwater Terminal 1,Berth-KT01,LPKtn,Capt. Nik Rosli Nik Mat,450
+TRM-KTN02,Kuantan Deepwater Terminal 1,Berth-KT02,LPKtn,Capt. Nik Rosli Nik Mat,450
+TRM-KTN03,Kuantan Deepwater Terminal 2,Berth-KT03,LPKtn,Capt. Nik Rosli Nik Mat,450
+TRM-KTN04,Kuantan Deepwater Terminal 2,Berth-KT04,LPKtn,Wan Azhar Wan Ismail,450
+TRM-KTN05,Gebeng Basin Pier,Berth-KT05,LPKtn,Wan Azhar Wan Ismail,200
+TRM-KTN06,Gebeng Basin Pier,Berth-KT06,LPKtn,Wan Azhar Wan Ismail,450
